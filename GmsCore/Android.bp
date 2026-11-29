@@ -24,6 +24,8 @@ android_app_import {
     apk: "GmsCore.apk",
     privileged: true,
     presigned: true,
+    preprocessed: true,
+    skip_preprocessed_apk_checks: true,
     overrides: ["com.qualcomm.location"],
     required: [
         "privapp-permissions-com.google.android.gms.xml",
