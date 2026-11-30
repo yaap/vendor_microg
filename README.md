@@ -3,6 +3,20 @@
 This is a collection of FOSS APKs, coupled with the respective Makefiles for an
 easy integration in the Android build system.
 
+## YAAP integration
+
+YAAP inherits `vendor/microg/microg.mk` when `TARGET_BUILD_GAPPS` is unset or
+false. The APKs retain their upstream signatures; the YAAP framework's
+microG exception is limited to the specified package names and signer.
+
+On ARM64 builds, `GmsCore_arm64_libraries` installs the ARM64 members of the
+signed GmsCore APK beside the APK. Android does not extract those members
+while scanning a bundled system app. Do not rezip or re-sign the APK to
+change its native library layout.
+
+## Upstream LineageOS integration
+
+
 To include them in your build, add a repo manifest file to include this repository as `vendor/partner_gms` and set
 `WITH_GMS` to `true` when building.
 

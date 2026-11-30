@@ -1,5 +1,6 @@
 PRODUCT_PACKAGES += \
 	GmsCore \
+	GmsCore_arm64_libraries \
 	GsfProxy \
 	FakeStore \
 	IchnaeaNlpBackend \
